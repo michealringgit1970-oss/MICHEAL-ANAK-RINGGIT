@@ -1,0 +1,5 @@
+{
+  "name": "EduGrade AI",
+  "description": "An intelligent student assignment grading system inspired by Google Drive integration. It allows teachers to upload student assignments (PDF/Images/Text), define rubrics, and use Gemini 2.5 to automatically grade, provide feedback, and analyze student performance.",
+  "requestFramePermissions": []
+}
